@@ -2,13 +2,13 @@
 """One Line, One Whole Story entry: a complete story in a single line.
 
 The brief asks for one line (at most 240 characters) that carries a
-whole story: a turn, an ending, and economy. Version 2: the broken
-voicemail.
+whole story: a turn, an ending, and economy. Version 3: the chess
+lesson.
 """
 
 STORY = (
-    "When the voicemail she had kept for six years finally broke, she "
-    "realized she had never been saving his words at all, only his laugh."
+    "The old man at the chess table let the boy win for a year, then beat "
+    "him in nine moves: some lessons only land when you lose what felt yours."
 )
 
 
