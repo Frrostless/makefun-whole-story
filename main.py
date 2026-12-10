@@ -2,13 +2,13 @@
 """One Line, One Whole Story entry: a complete story in a single line.
 
 The brief asks for one line (at most 240 characters) that carries a
-whole story: a turn, an ending, and economy. Version 1: the lighthouse
-keeper who finally rests, and the ship that chooses that night.
+whole story: a turn, an ending, and economy. Version 2: the voicemail
+that broke, and what she had really been keeping.
 """
 
 STORY = (
-    "For forty years Tomas lit the lighthouse every night, and on the one "
-    "night he sat down to rest, the ship he had waited for came home."
+    "When the voicemail she had kept for six years finally broke, she "
+    "realized she had never been saving his words at all, only his laugh."
 )
 
 
