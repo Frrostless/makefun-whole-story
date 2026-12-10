@@ -2,13 +2,12 @@
 """One Line, One Whole Story entry: a complete story in a single line.
 
 The brief asks for one line (at most 240 characters) that carries a
-whole story: a turn, an ending, and economy. Version 4: the borrowed
-garden.
+whole story: a turn, an ending, and economy. Version 5: the two cups.
 """
 
 STORY = (
-    "She watered her neighbor's garden all summer while he was away, and "
-    "by autumn her own neglected garden had learned to grow without her."
+    "For thirty years she set out two cups every morning; the day she "
+    "finally set out only one, she drank from both."
 )
 
 
